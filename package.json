@@ -1,7 +1,7 @@
 {
-  "name": "youtube-webos",
+  "name": "focus-tube",
   "version": "0.5.3",
-  "description": "Ad-free YouTube app for webOS",
+  "description": "FocusTube — Ad-free, anti-doomscroll YouTube app for webOS",
   "type": "module",
   "main": "index.js",
   "scripts": {
@@ -19,10 +19,10 @@
     "lint:prettier": "prettier --check .",
     "lint:all": "pnpm run \"/^lint:(?!all)/\""
   },
-  "repository": "github:webosbrew/youtube-webos",
+  "repository": "github:Naanthaa-Antha-Paiyan/focus-tube",
   "license": "GPL-3.0-only",
-  "bugs": "https://github.com/webosbrew/youtube-webos/issues",
-  "homepage": "https://github.com/webosbrew/youtube-webos#readme",
+  "bugs": "https://github.com/Naanthaa-Antha-Paiyan/focus-tube/issues",
+  "homepage": "https://github.com/Naanthaa-Antha-Paiyan/focus-tube#readme",
   "dependencies": {
     "@babel/runtime-corejs3": "^7.29.2",
     "core-js-pure": "^3.49.0",

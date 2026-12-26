@@ -1,16 +1,15 @@
 <h1 align="center">
-  YouTube Ad-Free
+  FocusTube
 </h1>
 <p align="center">
-  <img src="https://img.shields.io/github/stars/webosbrew/youtube-webos?style=flat-square&logo=github" alt="GitHub Stars">
-  <img src="https://img.shields.io/github/v/release/webosbrew/youtube-webos?style=flat-square" alt="Latest Release">
-  <img src="https://img.shields.io/github/contributors/webosbrew/youtube-webos?style=flat-square" alt="Contributors">
-  <img src="https://img.shields.io/github/downloads/webosbrew/youtube-webos/total?style=flat-square" alt="Total Downloads">
+  <img src="https://img.shields.io/github/stars/Naanthaa-Antha-Paiyan/focus-tube?style=flat-square&logo=github" alt="GitHub Stars">
+  <img src="https://img.shields.io/github/v/release/Naanthaa-Antha-Paiyan/focus-tube?style=flat-square" alt="Latest Release">
   <img src="https://img.shields.io/badge/LG-webOS-000000?logo=webos&logoColor=white&style=flat-square" alt="webOS">
+  <img src="https://img.shields.io/badge/Based%20on-webosbrew%2Fyoutube--webos-red?style=flat-square" alt="Based on webosbrew/youtube-webos">
 </p>
 
 <p align="center">
-  YouTube app for webOS TV with ad blocking and other enhancements
+  Anti-doomscroll, ad-free YouTube app for LG webOS TV — forked from <a href="https://github.com/webosbrew/youtube-webos">webosbrew/youtube-webos</a>.
 </p>
 
 ![Configuration Screen](./screenshots/1_sm.jpg?raw=true)
@@ -18,7 +17,18 @@
 
 ---
 
-## Features
+## What's Added in FocusTube
+
+Built on top of **YouTube Ad-Free (`webosbrew/youtube-webos`)**, FocusTube keeps intentional viewing while removing Shorts doomscrolling traps and improving TV navigation:
+
+- **Play Shorts in the Long-Form Watch Player** — opens Shorts inside the regular video player with full progress/seek bar, standard Left/Right D-pad seeking, no Down-to-scroll-next behavior, and no auto-looping at the end.
+- **Hide Shorts from Side Navigation** — removes the Shorts tab from the left sidebar (and disables launch-to-Shorts), while keeping Shorts discoverable via Home and Search.
+- **Shorts Metadata Details** — displays channel name, view count, upload date, and video duration on Shorts tiles while browsing (persistent across thumbnail focus changes) as well as during playback.
+- **Side-by-Side Squeezeback Comments** — shrinks 16:9 videos cleanly to the left with rounded corners when opening comments instead of covering the video; keeps vertical Shorts-format videos full height and centered in the remaining space left of the comments panel.
+- **End Screen Comments & Channel Buttons** — adds **Comments** (with comment count) and **Channel** buttons right next to Replay on the video end screen so you don't need to replay a video just to read comments or visit the creator's channel.
+- **Shorts Scroll Lock & Remote Fallback** — locks Shorts reel navigation (`lockShortsScroll`) when using the Shorts player and maps Up/Down to seek backward/forward inside the Short.
+
+## Upstream Features (from `webosbrew/youtube-webos`)
 
 - Ad Blocking
 - [SponsorBlock](https://sponsor.ajay.app/) Integration
@@ -26,7 +36,7 @@
 - Force Highest Video Quality
 - Audio-Only Mode (🟦 Blue button on remote)
 - Full Animation Support
-- Shorts Removal
+- Shorts Removal (optional full removal from subscriptions)
 - Higher-Quality Thumbnails
 - On-Screen Clock Overlay
 - YouTube Logo Removal
@@ -34,7 +44,7 @@
 - Bypass account selector screen
 
 > [!NOTE]
-> Press the 🟩 **Green** button on your remote to access the configuration screen.
+> Press the 🟩 **Green** button on your remote to access the configuration screen and toggle any FocusTube or upstream feature.
 
 ---
 
@@ -48,11 +58,15 @@
 
 You can install the app using one of the following methods:
 
-- **[webOS Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel):**
-  App is available in the official webOS Brew repository.
 - **[Device Manager](https://github.com/webosbrew/dev-manager-desktop):**
-  Use a pre-built `.ipk` file from the [Releases](https://github.com/webosbrew/youtube-webos/releases) page.
-- **Command Line (webOS CLI):** Configure the tools [below](#development-setup)
+  Use a pre-built `.ipk` file from the [Releases](https://github.com/Naanthaa-Antha-Paiyan/focus-tube/releases) page (or build from source below).
+- **Command Line (webOS CLI):** Configure the tools [below](#development-setup).
+
+---
+
+## Credits
+
+This project is a fork of [**webosbrew/youtube-webos**](https://github.com/webosbrew/youtube-webos), which provides the ad-free YouTube webOS wrapper, SponsorBlock integration, and core patches (`GPL-3.0-only`).
 
 ---
 
@@ -87,8 +101,8 @@ luna-send-pub -n 1 'luna://com.webos.service.eim/deleteDevice' '{"appId":"youtub
 1. Clone the repository.
 
    ```sh
-   git clone https://github.com/webosbrew/youtube-webos.git
-   cd youtube-webos
+   git clone https://github.com/Naanthaa-Antha-Paiyan/focus-tube.git
+   cd focus-tube
    ```
 
 2. Install dependencies.

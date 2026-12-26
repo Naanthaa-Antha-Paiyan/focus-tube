@@ -1,0 +1,59 @@
+.ytaf-endscreen-actions {
+  position: absolute;
+  left: 17.5rem;
+  top: 3.5rem;
+  z-index: 50;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.ytaf-endscreen-actions.ytaf-no-replay {
+  left: 4.125rem;
+}
+
+.ytaf-endscreen-action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  height: 2.625rem;
+  padding: 0 1rem;
+  border: 0.125rem solid rgba(255, 255, 255, 0.22);
+  border-radius: 999px;
+  background-color: rgba(39, 39, 39, 0.88);
+  color: #f1f1f1;
+  font-family: Roboto, Arial, Helvetica, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  outline: none;
+  transition:
+    transform 0.15s ease,
+    background-color 0.15s ease,
+    color 0.15s ease,
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.ytaf-endscreen-action-btn.ytaf-focused,
+.ytaf-endscreen-action-btn:focus {
+  background-color: #f1f1f1;
+  color: #0f0f0f;
+  border-color: #f1f1f1;
+  transform: scale(1.05);
+  box-shadow: 0 0 0 0.22rem rgba(255, 255, 255, 0.35);
+}
+
+.ytaf-endscreen-action-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex-shrink: 0;
+  fill: currentColor;
+}
+
+.ytaf-endscreen-comments-count {
+  opacity: 0.78;
+  font-weight: 500;
+}

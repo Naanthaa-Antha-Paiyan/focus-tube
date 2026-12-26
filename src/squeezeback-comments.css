@@ -1,0 +1,60 @@
+/* Smooth squeezeback shrink/expand animation and rounded corners on watch page */
+body.ytaf-squeezeback-enabled.WEB_PAGE_TYPE_WATCH #player-container {
+  transition:
+    transform 0.35s cubic-bezier(0.2, 0, 0, 1),
+    border-radius 0.35s cubic-bezier(0.2, 0, 0, 1) !important;
+  overflow: hidden;
+}
+
+body.ytaf-squeezeback-enabled.WEB_PAGE_TYPE_WATCH:not(.ytaf-vertical-video)
+  #player-container.wiQQmb {
+  border-radius: 2.5rem;
+}
+
+body.ytaf-squeezeback-enabled.WEB_PAGE_TYPE_WATCH:not(.ytaf-vertical-video)
+  #player-container.wiQQmb
+  .aeeFdf,
+body.ytaf-squeezeback-enabled.WEB_PAGE_TYPE_WATCH:not(.ytaf-vertical-video)
+  #player-container.wiQQmb
+  .html5-video-player {
+  border-radius: inherit;
+  overflow: hidden;
+}
+
+body.ytaf-squeezeback-enabled.WEB_PAGE_TYPE_WATCH #player-container .iha0pc {
+  transition:
+    border-radius 0.35s cubic-bezier(0.2, 0, 0, 1),
+    box-shadow 0.35s cubic-bezier(0.2, 0, 0, 1);
+}
+
+/* Vertical / Shorts-format videos: do not shrink; center in space left of comments */
+body.ytaf-squeezeback-enabled.ytaf-vertical-video.WEB_PAGE_TYPE_WATCH
+  #player-container.wiQQmb {
+  transform: translateX(var(--ytaf-vertical-shift, -14.625rem)) !important;
+  border-radius: 0 !important;
+}
+
+body.ytaf-squeezeback-enabled.ytaf-vertical-video.WEB_PAGE_TYPE_WATCH
+  #player-container.wiQQmb
+  .aeeFdf {
+  transform: none !important;
+}
+
+body.ytaf-squeezeback-enabled.ytaf-vertical-video.WEB_PAGE_TYPE_WATCH
+  #player-container.wiQQmb
+  .iha0pc,
+body.ytaf-squeezeback-enabled.ytaf-vertical-video.WEB_PAGE_TYPE_WATCH .bGUT7d {
+  display: none !important;
+}
+
+body.ytaf-squeezeback-enabled.ytaf-vertical-video.WEB_PAGE_TYPE_WATCH
+  ytlr-squeezeback-player.q8g91c {
+  left: calc(
+    40rem + var(--ytaf-vertical-shift, -14.625rem) - 12.66rem
+  ) !important;
+  right: auto !important;
+  top: 0 !important;
+  bottom: 0 !important;
+  width: 25.32rem !important;
+  height: 45rem !important;
+}

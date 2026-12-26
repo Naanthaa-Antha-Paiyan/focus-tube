@@ -13,9 +13,15 @@ document.addEventListener(
 );
 
 import './app_api/index';
+import './squeezeback-comments';
 import './adblock.js';
 import './hooks/json-stringify';
 import './shorts.js';
+import './shorts-in-watch';
+import './shorts-lock';
+import './hide-shorts-nav';
+import './shorts-details';
+import './endscreen-comments';
 import './sponsorblock.js';
 import './ui.js';
 import './font-fix.css';

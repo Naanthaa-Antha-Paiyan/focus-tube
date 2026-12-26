@@ -127,6 +127,12 @@ function createOptionsPanel() {
   elmContainer.appendChild(createConfigCheckbox('hideLogo'));
   elmContainer.appendChild(createConfigCheckbox('showWatch'));
   elmContainer.appendChild(createConfigCheckbox('removeShorts'));
+  elmContainer.appendChild(createConfigCheckbox('lockShortsScroll'));
+  elmContainer.appendChild(createConfigCheckbox('hideShortsNav'));
+  elmContainer.appendChild(createConfigCheckbox('shortsInWatchPlayer'));
+  elmContainer.appendChild(createConfigCheckbox('showShortsDetails'));
+  elmContainer.appendChild(createConfigCheckbox('squeezebackComments'));
+  elmContainer.appendChild(createConfigCheckbox('endscreenCommentsButton'));
   elmContainer.appendChild(createConfigCheckbox('forceHighResVideo'));
   elmContainer.appendChild(createConfigCheckbox('removeEndscreen'));
   elmContainer.appendChild(createConfigCheckbox('autoAccountSelect'));

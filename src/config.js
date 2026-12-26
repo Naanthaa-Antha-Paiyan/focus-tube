@@ -7,6 +7,30 @@ const configOptions = new Map([
     'removeShorts',
     { default: false, desc: 'Remove Shorts from subscriptions' }
   ],
+  [
+    'lockShortsScroll',
+    { default: true, desc: 'Lock Shorts to the one you opened (no scrolling)' }
+  ],
+  ['hideShortsNav', { default: true, desc: 'Hide Shorts in the side menu' }],
+  [
+    'shortsInWatchPlayer',
+    { default: true, desc: 'Play Shorts in long-form video player' }
+  ],
+  [
+    'showShortsDetails',
+    { default: true, desc: 'Show channel, views, date & duration on Shorts' }
+  ],
+  [
+    'squeezebackComments',
+    { default: true, desc: 'Shrink video beside comments panel' }
+  ],
+  [
+    'endscreenCommentsButton',
+    {
+      default: true,
+      desc: 'Show Comments & Channel buttons when video ends'
+    }
+  ],
   ['enableSponsorBlock', { default: true, desc: 'Enable SponsorBlock' }],
   [
     'enableSponsorBlockSponsor',
