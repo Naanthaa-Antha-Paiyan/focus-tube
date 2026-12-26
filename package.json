@@ -1,6 +1,6 @@
 {
   "name": "focus-tube",
-  "version": "0.5.3",
+  "version": "0.5.4",
   "description": "FocusTube — Ad-free, anti-doomscroll YouTube app for webOS",
   "type": "module",
   "main": "index.js",
